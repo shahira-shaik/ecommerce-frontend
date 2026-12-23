@@ -34,7 +34,7 @@ const products = [
   {
     id: 5,
     name: "Smart Watch",
-    price: 9988,
+    price: 9999,
     category: "Wearables",
     image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
     description: "A smart watch to track fitness, heart rate, steps and notifications. Stylish and easy to use every day."
